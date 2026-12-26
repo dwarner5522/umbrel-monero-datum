@@ -24,7 +24,7 @@ MAX64 = 0xFFFFFFFFFFFFFFFF
 BLOCK_SECONDS = 120
 
 DEFAULTS = {
-    "host": "0.0.0.0", "port": 3341,
+    "host": "0.0.0.0", "port": 3361,
     "poll-interval": 0.5,           # seconds between looks at the node's newest block
     "template-refresh": 20,         # seconds until new work with the latest transactions
     "node-timeout": 300,            # stop mining after the node has been away for this long

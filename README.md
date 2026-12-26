@@ -6,7 +6,7 @@ A solo-mining stratum server for Monero (XMR) with a dashboard, for umbrelOS 1.x
 - `server/stratum.py`: the stratum server
 - `server/server.py`: the payout address and the dashboard
 
-Python's standard library only, plus RandomX to check shares. Miners connect to `umbrel.local:3341`. The login only names the miner; for a fixed difficulty use the password `d=50000`.
+Python's standard library only, plus RandomX to check shares. Miners connect to `umbrel.local:3361`. The login only names the miner; for a fixed difficulty use the password `d=50000`.
 
 ## How it works
 

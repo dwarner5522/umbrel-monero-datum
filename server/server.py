@@ -229,7 +229,7 @@ async def run():
     logging.getLogger().addHandler(lines)
     data, bind = env("DATA_DIR", "/data"), env("BIND", "0.0.0.0")
     rpc = NodeRpc(env("NODE_HOST"), int(env("NODE_RPC_PORT", "18081")), env("NODE_RPC_USER"), env("NODE_RPC_PASS"))
-    datum = DatumServer({"host": bind, "port": int(env("STRATUM_PORT", "3341")), "randomx-lib": env("RANDOMX_LIB"),
+    datum = DatumServer({"host": bind, "port": int(env("STRATUM_PORT", "3361")), "randomx-lib": env("RANDOMX_LIB"),
                          "blocks-file": os.path.join(data, "blocks.jsonl")}, rpc, os.path.join(data, "settings.json"))
     stop = asyncio.Event()
     for sig in (signal.SIGINT, signal.SIGTERM):

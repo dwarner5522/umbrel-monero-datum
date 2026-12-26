@@ -40,7 +40,7 @@ ENV RANDOMX_LIB=/usr/local/lib/librandomx.so \
 
 WORKDIR /app
 USER 1000:1000
-EXPOSE 3000 3341
+EXPOSE 3000 3361
 VOLUME /data
 
 CMD ["python3", "server.py"]
